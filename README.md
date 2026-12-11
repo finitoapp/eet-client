@@ -983,9 +983,9 @@ Stažení potvrďte až po úspěšném uložení; po `ackDownload()` server dat
 
 | Konstanta | Základní URL |
 | --- | --- |
-| `CaeetEndpoint.test` | `https://test.caeet.gov.cz/api` |
-| `CaeetEndpoint.trial` | `https://zkus.caeet.gov.cz/api` |
-| `CaeetEndpoint.production` | `https://caeet.gov.cz/api` |
+| `CaeetEndpoint.test` | `https://ca.test.caeet.gov.cz/api` |
+| `CaeetEndpoint.trial` | `https://ca.zkus.caeet.gov.cz/api` |
+| `CaeetEndpoint.production` | `https://ca.caeet.gov.cz/api` |
 
 `baseUrl` zůstává povinné a přijímá i vlastní URL. Jde o adresy REST API
 certifikační autority, nikoli [EET SOAP endpointy](#endpointy).

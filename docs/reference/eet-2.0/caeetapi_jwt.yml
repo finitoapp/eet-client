@@ -4,11 +4,11 @@ info:
   title: CAEET API - JWT Token
   description: API pro CAEET
 servers:
-- url: https://test.caeet.gov.cz/api
+- url: https://ca.test.caeet.gov.cz/api
   description: Testovací prostředí
-- url: https://zkus.caeet.gov.cz/api
+- url: https://ca.zkus.caeet.gov.cz/api
   description: Zkušební prostředí
-- url: https://caeet.gov.cz/api
+- url: https://ca.caeet.gov.cz/api
   description: Produkční prostředí
 tags:
 - name: request
