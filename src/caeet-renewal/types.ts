@@ -29,9 +29,9 @@ export interface CaeetRenewalRequestOptions {
 
 /** CA EET renewal API environments published in caeetapi_jwt.yml. */
 export const CaeetEndpoint = {
-  test: "https://test.caeet.gov.cz/api",
-  trial: "https://zkus.caeet.gov.cz/api",
-  production: "https://caeet.gov.cz/api",
+  test: "https://ca.test.caeet.gov.cz/api",
+  trial: "https://ca.zkus.caeet.gov.cz/api",
+  production: "https://ca.caeet.gov.cz/api",
 } as const;
 
 /** The five states distinguished by RequestStatusDTO. */
