@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 once it reaches its first published release.
 
+## [0.4.1](https://github.com/finitoapp/eet-client/compare/v0.4.0...v0.4.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* use the ca. hosts of the CA EET renewal API, the others have no DNS record ([#38](https://github.com/finitoapp/eet-client/issues/38)) ([65095f1](https://github.com/finitoapp/eet-client/commit/65095f13ed5adc7d1ee2ebc115eeaa6b9a16b033))
+
 ## [0.4.0](https://github.com/finitoapp/eet-client/compare/v0.3.0...v0.4.0) (2026-10-19)
 
 
